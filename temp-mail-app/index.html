@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TempMail Pro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+
+<div class="container">
+
+<header class="topbar">
+
+<div class="logo">
+📧 TempMail Pro
+</div>
+
+<div class="status">
+<span class="status-dot"></span>
+<span id="statusText">Ready</span>
+</div>
+
+</header>
+
+<section class="hero-card">
+
+<h1>
+Temporary Email
+</h1>
+
+<p>
+실시간 이메일 수신 및 OTP 자동 추출
+</p>
+
+<div class="email-row">
+
+<input
+id="emailAddress"
+type="text"
+readonly
+placeholder="새 이메일을 생성하세요">
+
+<button
+id="copyEmailBtn">
+복사 </button>
+
+</div>
+
+<div class="action-row">
+
+<button
+id="generateBtn">
+새 이메일 생성 </button>
+
+<button
+id="refreshBtn">
+새로고침 </button>
+
+</div>
+
+</section>
+
+<section class="stats-grid">
+
+<div class="stat-card">
+
+<div class="stat-title">
+도메인
+</div>
+
+<div
+id="domainLabel"
+class="stat-value">
+-
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-title">
+메일 수
+</div>
+
+<div
+id="mailCount"
+class="stat-value">
+0
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-title">
+메시지
+</div>
+
+<div
+id="messageCounter"
+class="stat-value">
+0
+</div>
+
+</div>
+
+<div class="stat-card">
+
+<div class="stat-title">
+통계
+</div>
+
+<div
+id="statEmails"
+class="stat-value">
+0
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard">
+
+<div class="mail-panel">
+
+<div class="panel-header">
+
+<h2>
+받은 메일
+</h2>
+
+</div>
+
+<div id="mailList">
+
+<div class="empty-state">
+메일이 없습니다
+</div>
+
+</div>
+
+</div>
+
+<div class="viewer-panel">
+
+<div class="panel-header">
+
+<h2>
+OTP
+</h2>
+
+<button
+id="copyOtpBtn">
+OTP 복사 </button>
+
+</div>
+
+<div
+id="otpCode"
+class="otp-box">
+------
+</div>
+
+<div
+id="mailContent"
+class="mail-content">
+
+메일을 선택하세요.
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-text">
+
+TempMail Pro
+
+<span>
+Powered by Mail.tm
+</span>
+
+</div>
+
+</footer>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
